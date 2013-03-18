@@ -4,10 +4,10 @@
 1. Make sure they're all up to date, and that you're on their master branches.
 1. In the openseadragon repository:
   1. Update the version number in package.json and commit.
-  1. Tag that commit with the new version number.
+  1. Tag that commit with the new version number and push to GitHub.
   1. `grunt publish` to build and publish to the site-build folder.
 1. In the site-build repository:
-  1. Update the version number in build.properties and commit.
+  1. Update the version number in build.properties, commit, and push to GitHub.
   1. Run `ant publish` to build and publish to the openseadragon.github.com folder.
 1. In the openseadragon.github.com folder:
   1. Commit the changes and push to GitHub.
