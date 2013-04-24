@@ -6,7 +6,8 @@
   1. Update the version number in package.json.
   1. Update the changelog.txt for what's changed since the last version.
   1. Commit.
-  1. `git tag -a v<version> -m <version>` (note the `v`).  Double-check the tag in `gitk`, then `git push origin master v<version>`.
+  1. `git tag -a v<version> -m <version>` (note the `v`), for example: `git tag -a v0.9.125 -m 0.9.125`.
+  1. Double-check the tag in `gitk`, then `git push origin master v<version>`.
   1. `grunt publish` to build and publish to the site-build folder.
 1. In the site-build repository:
   1. Commit the changes from the previous step, and push to GitHub.
