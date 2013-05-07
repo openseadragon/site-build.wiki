@@ -2,19 +2,18 @@
 
 1. Make sure you have all three repositories (openseadragon, openseadragon.github.com, and site-build) cloned next to each other in the same folder.
 1. Make sure they're all up to date, and that you're on their master branches.
-1. Make sure the `changelog.txt` file lists all the relevant changes and remove the "in progress" indication from the top version.
 1. In the openseadragon repository:
   1. Update the version number in package.json.
-  1. Update the changelog.txt for what's changed since the last version.
+  1. Make sure the `changelog.txt` file lists all the relevant changes and remove the "in progress" indication from the top version.
   1. Commit.
   1. `git tag -a v<version> -m <version>` (note the `v`), for example: `git tag -a v0.9.125 -m 0.9.125`.
   1. Double-check that you tagged the correct revision (you can use `gitk`, the GitHub GUI, or straight git like `git show v<version>`).
   1. `git push origin master v<version>`.
   1. `grunt publish` to build and publish to the site-build folder.
+  1. Add the next version number along with "in progress" to `changelog.txt`.
 1. In the site-build repository:
   1. Commit the changes from the previous step, and push to GitHub.
   1. Run `grunt publish` to build and publish to the openseadragon.github.com folder.
 1. In the openseadragon.github.com folder:
   1. Commit the changes and push to GitHub.
 1. Let Ian know, and he'll tweet about it from @openseadragon.
-1. Add the next version number along with "in progress" to `changelog.txt` in the openseadragon repository.
