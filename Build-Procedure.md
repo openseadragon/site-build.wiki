@@ -10,6 +10,7 @@
   1. Double-check that you tagged the correct revision (you can use `gitk`, the GitHub GUI, or straight git like `git show v<version>`).
   1. `git push origin master v<version>`.
   1. `grunt publish` to build and publish to the site-build folder.
+  1. Create a new release at https://github.com/openseadragon/openseadragon/releases/new and upload the files in build/releases. Enter the appropriate info from the changelog.
   1. Add the next version number along with "in progress" to `changelog.txt`; commit and push.
 1. In the site-build repository:
   1. Commit the changes from the previous step, and push to GitHub.
