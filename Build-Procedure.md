@@ -14,8 +14,8 @@
   1. Add the next version number along with "in progress" to `changelog.txt`; commit and push.
 1. In the site-build repository:
   1. Commit the changes from the previous step.
-  1. `git tag <version>`
-  1. `git push origin master <version>`
+  1. `git tag -a v<version> -m <version>` (note the `v`)
+  1. `git push origin master v<version>`
   1. Run `grunt publish` to build and publish to the openseadragon.github.com folder.
 1. In the openseadragon.github.com folder:
   1. Commit the changes and push to GitHub.
