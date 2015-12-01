@@ -1,5 +1,7 @@
 ## For every new stable build:
 
+NOTE: We'll have to update this to include the appropriate bits from: https://docs.npmjs.com/getting-started/publishing-npm-packages
+
 1. Make sure you have all three repositories (openseadragon, openseadragon.github.com, and site-build) cloned next to each other in the same folder.
 1. Make sure they're all up to date, and that you're on their master branches.
 1. In the openseadragon repository:
