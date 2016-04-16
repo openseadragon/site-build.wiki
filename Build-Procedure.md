@@ -3,6 +3,7 @@
 NOTE: We'll have to update this to include the appropriate bits from: https://docs.npmjs.com/getting-started/publishing-npm-packages
 
 1. Make sure you have all three repositories (openseadragon, openseadragon.github.com, and site-build) cloned next to each other in the same folder.
+1. Check to see if there are any pull requests in the site-build repository waiting to be merged for the release. If so (and they're ready), merge them.
 1. Make sure they're all up to date, and that you're on their master branches.
 1. In the openseadragon repository:
   1. Update the version number in package.json.
