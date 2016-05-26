@@ -1,7 +1,5 @@
 ## For every new stable build:
 
-NOTE: We'll have to update this to include the appropriate bits from: https://docs.npmjs.com/getting-started/publishing-npm-packages
-
 1. Make sure you have all three repositories (openseadragon, openseadragon.github.com, and site-build) cloned next to each other in the same folder.
 1. Check to see if there are any pull requests in the site-build repository waiting to be merged for the release. If so (and they're ready), merge them.
 1. Make sure they're all up to date, and that you're on their master branches.
@@ -14,6 +12,7 @@ NOTE: We'll have to update this to include the appropriate bits from: https://do
   1. `git push origin master v<version>`.
   1. `grunt publish` to build and publish to the site-build folder.
   1. Create a new release at https://github.com/openseadragon/openseadragon/releases/new and upload the files in build/releases. Enter the appropriate info from the changelog.
+  1. Publish the release to npm: `npm publish` (see https://docs.npmjs.com/getting-started/publishing-npm-packages for more info).
   1. Add the next version number along with "in progress" to `changelog.txt`; commit and push.
 1. In the site-build repository:
   1. Commit the changes from the previous step.
@@ -23,4 +22,4 @@ NOTE: We'll have to update this to include the appropriate bits from: https://do
   1. Run `grunt publish` to build and publish to the openseadragon.github.com folder.
 1. In the openseadragon.github.com folder:
   1. Commit the changes and push to GitHub.
-1. Let Ian know, and he'll tweet about it from @openseadragon.
+1. Let Ian know, and he'll tweet about it from @openseadragon and mention it in Gitter.
