@@ -23,3 +23,4 @@
 1. In the openseadragon.github.com folder:
   1. Commit the changes and push to GitHub.
 1. Let Ian know, and he'll tweet about it from @openseadragon and mention it in Gitter.
+1. Update https://github.com/openseadragon/svg-overlay and https://github.com/openseadragon/browser-extension to the latest version of OSD and merge any of their pull requests that have been waiting for the new release.
