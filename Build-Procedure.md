@@ -18,7 +18,6 @@
     1. Commit the changes from the previous step.
     1. `git tag -a v<version> -m <version>` (note the `v`)
     1. `git push origin master v<version>`
-    1. If there are any pull requests waiting for the release, merge them and pull them down.
     1. Run `grunt publish` to build and publish to the openseadragon.github.com folder.
 1. In the openseadragon.github.com folder:
     1. Commit the changes and push to GitHub.
