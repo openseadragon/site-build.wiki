@@ -3,6 +3,7 @@
 1. Make sure you have all three repositories (openseadragon, openseadragon.github.com, and site-build) cloned next to each other in the same folder.
 1. Check to see if there are any pull requests in the site-build repository waiting to be merged for the release. If so (and they're ready), merge them.
 1. Make sure they're all up to date, and that you're on their master branches.
+1. If it's been a while, you might want to do a test `grunt publish` from the openseadragon repository and a `grunt doc` and `grunt dev` in the site-build repository to check the documentation for problems.
 1. In the openseadragon repository:
     1. Update the version number in package.json.
     1. Make sure the `changelog.txt` file lists all the relevant changes and remove the "in progress" indication from the top version.
