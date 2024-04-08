@@ -5,8 +5,8 @@
 1. Make sure they're all up to date, and that you're on their master branches.
 1. Do a test `grunt publish` from the openseadragon repository and a `grunt doc` in the site-build repository to make sure the JSDocs build. If you want, you can also do a `grunt dev` in the site-build repository to check it visually.
 1. In the openseadragon repository:
-    1. Update the version number in package.json.
-    1. Update the version number and date in CITATION.cff.
+    1. Update the version number in `package.json`.
+    1. Update the version number and date in `CITATION.cff`.
     1. Make sure the `changelog.txt` file lists all the relevant changes and remove the "in progress" indication from the top version.
     1. Commit.
     1. `git tag -a v<version> -m <version>` (note the `v`), for example: `git tag -a v0.9.125 -m 0.9.125`.
